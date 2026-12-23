@@ -1,7 +1,7 @@
 # Eva Oberholzer
 
-Co-Founder & CEO of [ZWING](https://zwing.finance), verifiable intelligence for digital assets. One knowledge graph, 586K+ entities and 14M+ sourced facts, queryable by AI agents over MCP. Built AI-first on Claude.
+I'm a growth leader based in Zurich and the founder of Provenor, where I build AI agents for sales, marketing and RevOps with Claude Code.
 
-Earlier I was Chief Growth Officer at the Cardano Foundation and at DFINITY, and CMO at SEBA Bank.
+Before that I was Chief Growth Officer at the Cardano Foundation and at DFINITY, and Chief Marketing & Communications Officer at SEBA Bank.
 
-Our verification methodology is on [arXiv](https://arxiv.org/abs/2605.05145). More on [LinkedIn](https://linkedin.com/in/evaoberholzer) and [zwing.finance](https://zwing.finance).
+I also co-developed [ZWING](https://zwing.finance), a research project on verifiable AI. The method is on [arXiv](https://arxiv.org/abs/2605.05145).
